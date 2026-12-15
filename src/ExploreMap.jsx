@@ -208,7 +208,7 @@ function AssessmentMap({ width, height, view }) {
       {/* Every screen: details for the clicked or tapped place, with report links */}
       <div className="map-readout" aria-live="polite">{detailsBox}</div>
        <p className="data-note">
-        Don’t see a public report? If you have a data request,{' '}
+        Don’t see a public report? We may be able to share details. Just {' '}
         <a href={`mailto:${CLOSING.email}`}>reach out</a>.
       </p>
     </>
