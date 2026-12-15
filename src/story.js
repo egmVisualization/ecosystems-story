@@ -47,11 +47,13 @@ export const STEPS = [
       'Democracy Fund.',
   },
   {
-    chapter: 'press-forward',
+        chapter: 'press-forward',
     label: 'Press Forward Local Chapters',
     throughYear: 2026,
     text: 'Press Forward launched in 2023, requiring a deeper understanding of local news ' +
-      'ecosystems for emerging Press Forward Local Chapters.',
+      'ecosystems for emerging Press Forward Local Chapters. ' +
+      'We’ve supported six Local Chapters in their ecosystem assessments, ' +
+      'and we’ve supported many others with strategic guidance and data analysis.',
   },
   {
     chapter: 'macarthur',
@@ -59,7 +61,8 @@ export const STEPS = [
     throughYear: 2026,
     text: 'As the evaluation and learning partner for the MacArthur Foundation’s Local News ' +
       'team, we’ve supported them with ecosystem assessments of their first four priority ' +
-      'regions, which cover big swathes of the country.',
+      'regions, which cover big swathes of the country.' +
+      'The assessments have helped the Local News team understand the regions at a deeper level and execute their strategy.',
   },
 ]
 
