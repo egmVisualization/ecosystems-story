@@ -576,4 +576,9 @@
   .list-group ul {
     columns: 1;
   }
+
+  .step-card a {
+  font-weight: 600;
+  color: var(--ia-teal);
+}
 }

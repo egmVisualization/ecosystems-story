@@ -13,13 +13,21 @@ export const INTRO =
 // One step per chapter. `label` is the small heading on each card.
 // `throughYear`: assessments that belong to no chapter appear once the story reaches their year.
 export const STEPS = [
-  {
+    {
     chapter: 'first',
     label: 'The first assessment, 2019',
     throughYear: 2019,
-    text: 'IA’s first ecosystem assessment took place in 2019. We partnered with the News ' +
-      'Revenue Hub to assess Fort Worth. The work ultimately contributed to the development ' +
-      'of the Fort Worth Report.',
+    text: (
+      <>
+        IA’s first ecosystem assessment took place in 2019. We partnered with the News
+        Revenue Hub to assess Fort Worth. The work ultimately contributed to the
+        development of the{' '}
+        <a href="https://fortworthreport.org/" target="_blank" rel="noopener">
+          Fort Worth Report
+        </a>
+        .
+      </>
+    ),
   },
   {
     chapter: 'pilot',
