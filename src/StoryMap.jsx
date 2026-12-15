@@ -151,9 +151,6 @@ function StoryMap({ width, height, step, shown, highlight }) {
         </div>
       )}
 
-      <ul className="map-legend">
-        <li><span className="key key-earlier" />Earlier work</li>
-      </ul>
     </>
   )
 }
