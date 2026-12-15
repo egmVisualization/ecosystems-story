@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import * as d3 from 'd3'
+import { CLOSING } from './story'
 import { useDimensions } from './hooks/useDimensions'
 import {
   nation, stateBorders, allStateShapes,
@@ -206,6 +207,11 @@ function AssessmentMap({ width, height, view }) {
 
       {/* Every screen: details for the clicked or tapped place, with report links */}
       <div className="map-readout" aria-live="polite">{detailsBox}</div>
+            <div className="map-readout" aria-live="polite">{detailsBox}</div>
+      <p className="data-note">
+        Don’t see a public report? If you have a data request or a question,{' '}
+        <a href={`mailto:${CLOSING.email}`}>reach out</a>.
+      </p>
     </>
   )
 }
