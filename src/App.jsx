@@ -4,6 +4,7 @@ import { TITLE, INTRO, STEPS, CLOSING, stepState } from './story'
 import { useActiveStep } from './hooks/useActiveStep'
 import ResponsiveStoryMap from './StoryMap'
 import ResponsiveExploreMap from './ExploreMap'
+import iaLogo from './assets/ia-logo.png'
 import './App.css'
 
 export default function App() {
@@ -17,6 +18,7 @@ export default function App() {
     <main className="story">
       {/* ===== Opening ===== */}
       <header className="story-header">
+        <img src={iaLogo} alt="Impact Architects" className="logo" />
         <h1>{TITLE}</h1>
         <p className="lede">{INTRO}</p>
 

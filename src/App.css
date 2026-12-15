@@ -573,6 +573,24 @@
     font-size: 0.85rem;
   }
 
+  .data-note {
+  margin: 0.6rem 0 0;
+  font-size: 0.9rem;
+}
+
+.data-note a {
+  font-weight: 600;
+  color: var(--ia-teal);
+}
+
+.logo {
+  display: block;
+  width: 220px;
+  max-width: 60%;
+  height: auto;
+  margin-bottom: 2.5rem;
+}
+
   .list-group ul {
     columns: 1;
   }

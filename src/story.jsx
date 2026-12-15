@@ -69,7 +69,7 @@ export const STEPS = [
     throughYear: 2026,
     text: 'As the evaluation and learning partner for the MacArthur Foundation’s Local News ' +
       'team, we’ve supported them with ecosystem assessments of their first four priority ' +
-      'regions, which cover big swathes of the country.' +
+      'regions, which cover big swathes of the country. ' + 
       'The assessments have helped the Local News team understand the regions at a deeper level and execute their strategy.',
   },
 ]
