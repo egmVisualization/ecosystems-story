@@ -440,10 +440,10 @@
 
 .logo {
   display: block;
-  width: 220px;
-  max-width: 60%;
+  width: 340px;
+  max-width: 70%;
   height: auto;
-  margin-bottom: 2.5rem;
+  margin-bottom: 2rem;
 }
 
 @keyframes pulse {
