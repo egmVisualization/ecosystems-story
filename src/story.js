@@ -68,7 +68,7 @@ export const STEPS = [
 
 export const CLOSING = {
   text: 'We’ve covered a lot of the map, but there’s plenty more to go. If you don’t see ' +
-    'yourself here,',
+    'yourself here and may be in need of support,',
   linkText: 'reach out',
   email: 'lindsay@theimpactarchitects.com',
 }
